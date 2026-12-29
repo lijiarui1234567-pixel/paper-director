@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸片导演 · 内置动效"
+  short_description: "按真实口播编排镜头，直接渲染动态图解、真人构图、卡点音效与字幕"
+  default_prompt: "用 $paper-director 分析素材，写本片分镜，运行内置动效合成器并检查成片。"

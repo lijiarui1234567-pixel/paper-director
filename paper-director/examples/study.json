@@ -1,0 +1,58 @@
+{
+  "scenes": [
+    {
+      "start": 0,
+      "end": 2,
+      "person": "off",
+      "art": "compare",
+      "reason": "对比两种学习方式",
+      "title": "如何学习",
+      "items": [
+        {
+          "at": 0.25,
+          "label": "阅读",
+          "icon": "task"
+        },
+        {
+          "at": 0.85,
+          "label": "练习",
+          "icon": "tick"
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "person": "off",
+      "art": "flow",
+      "reason": "展示学习过程",
+      "title": "从理解到应用",
+      "items": [
+        {
+          "at": 2.2,
+          "label": "理解概念"
+        },
+        {
+          "at": 2.8,
+          "label": "动手验证"
+        },
+        {
+          "at": 3.35,
+          "label": "复盘结果"
+        }
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      2,
+      "比较两种学习方式"
+    ],
+    [
+      2,
+      4,
+      "理解、实践，再复盘"
+    ]
+  ]
+}
